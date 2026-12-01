@@ -1,0 +1,19 @@
+services:
+  kuber-ai:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      KUBER_DB: /app/data/kuber.db
+      # PRICE_URL: leave empty to use the fallback price (Rs 14,285.71/g).
+      # Set it to a JSON endpoint returning {"price_per_gram": ...} to use live prices.
+      PRICE_URL: ""
+      # LLM_ENABLED: "1" + GEMINI_API_KEY to enable optional Gemini prose.
+      # The system works fully without it; the LLM never decides money.
+      LLM_ENABLED: "0"
+    volumes:
+      - kuber-data:/app/data
+
+volumes:
+  kuber-data:

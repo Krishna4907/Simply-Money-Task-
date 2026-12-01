@@ -1,0 +1,4 @@
+# No third-party dependencies. Python 3.12 standard library only
+# (http.server, sqlite3, decimal, urllib). This is deliberate:
+# a dependency failing cannot take the service down, and
+# `docker compose up` / `python -m app.main` work offline.
