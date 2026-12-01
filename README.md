@@ -187,11 +187,4 @@ scripts/        build_teardown_docx.py
 Dockerfile  docker-compose.yml  Makefile  verify.sh  requirements.txt (empty, deliberate)
 ```
 
-## Submission checklist
 
-- [x] Task 1 teardown (1–2 pages + screenshots) — `docs/`
-- [x] Task 2 backend: conversation + one-time purchase + SIP (create/execute/pause/cancel)
-- [x] All listed inputs + sequences handled, with decisions documented above
-- [x] `docker compose up` brings it up; `bash verify.sh` exercises the full flow; tests pass
-- [ ] Task 0 (profile, refer 3 friends, feedback one-pager, follow on LinkedIn/Instagram/YouTube) — **to be done by me, in the app, not by this backend**
-- [ ] Walkthrough recording (max 5 min: boot, question, purchase, SIP, 3 instalments, trace one user, tests) — **to be recorded once the deployed/running flow is confirmed; `verify.sh` is the exact script for it**
